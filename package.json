@@ -1,0 +1,13 @@
+
+{
+  "name": "jarvis-alexa",
+  "version": "1.0.0",
+  "description": "Asistente inteligente para Amazon Echo Spot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
